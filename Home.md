@@ -43,3 +43,6 @@ ionic cap build android
 ```
 ionic cap open android
 ```
+
+## Last commit for "Sidang Tugas Akhir 2"
+37a16c1ea58c03c21e565291c4eda21321b5d0d1
